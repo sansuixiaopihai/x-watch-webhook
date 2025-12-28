@@ -1,0 +1,21 @@
+{
+  "name": "x-watch-webhook",
+  "version": "1.0.0",
+  "description": "A lightweight webhook service for receiving real-time tweet data from TwitterAPI.io",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "twitter",
+    "x",
+    "webhook",
+    "realtime",
+    "streaming"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
